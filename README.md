@@ -28,7 +28,7 @@ Generate diagram.json files for the [External Diagram Loader](https://github.com
 
 ```bash
 # Clone this repo into Claude Code's skills directory
-git clone https://github.com/YOUR_USERNAME/staruml-diagram-skill.git ~/.claude/skills/staruml-diagram
+git clone https://github.com/jancsi09/staruml-diagram-skill.git ~/.claude/skills/staruml-diagram
 ```
 
 Or manually:
