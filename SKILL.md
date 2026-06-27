@@ -126,11 +126,16 @@ Sub-files contain layout rules and type-specific notes. Shared rules are below.
 When the user says they edited the `.mdj` file in StarUML and wants to compare/sync `.diagram.json`:
 
 ```
-python extract_mdj.py <file.mdj>                  # list all diagrams
-python extract_mdj.py <file.mdj> --diagram <name>  # dump one diagram
+python extract_mdj.py <file.mdj>                              # list all diagrams
+python extract_mdj.py <file.mdj> --diagram <name>              # dump one diagram
+python extract_mdj.py <file.mdj> --diff <name> --json <x.json> # diff .mdj vs .diagram.json
 ```
 
-The script outputs element names, types, positions, and relationships. Compare against the corresponding `.diagram.json` and fix any differences.
+`--diff` compares the StarUML-edited `.mdj` against the generated `.diagram.json` and reports:
+missing/extra elements, type mismatches, position errors, missing/extra relationships,
+relationship type errors, and label errors.
+
+`--diagram` dumps element names, types, positions, and relationships — compare manually against the corresponding `.diagram.json`.
 
 ## Anti-Patterns (DO NOT)
 
