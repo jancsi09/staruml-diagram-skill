@@ -1,0 +1,11 @@
+{
+  "menu": [
+    {
+      "id": "file.import",
+      "submenu": [
+        { "type": "separator" },
+        { "label": "External Diagram (JSON)...", "id": "file.import.external-diagram", "command": "external-loader:import" }
+      ]
+    }
+  ]
+}

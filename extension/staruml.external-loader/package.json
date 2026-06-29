@@ -1,0 +1,13 @@
+{
+  "name": "staruml.external-loader",
+  "title": "External Diagram Loader",
+  "description": "Load diagrams from external JSON files",
+  "version": "1.0.0",
+  "author": {
+    "name": "Claude"
+  },
+  "license": "MIT",
+  "engines": {
+    "staruml": ">=6.0.0"
+  }
+}

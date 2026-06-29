@@ -5,13 +5,17 @@ description: Generate diagram.json files for the External Diagram Loader StarUML
 
 # StarUML Diagram (External Diagram Loader)
 
+## Prerequisite
+
+**First-time setup:** Copy `extension/staruml.external-loader/` into StarUML's extensions directory and restart StarUML. See [README.md](README.md#2-install-the-staruml-extension) for OS-specific paths. Once installed, **File → Import → External Diagram (JSON)...** appears in the menu — this is a one-time install.
+
 ## Workflow
 
 1. Understand diagram type and content from user
 2. Read the sub-file for that diagram type (see routing table below)
 3. Generate JSON with positioned elements and relationships
 4. Write to `~/Desktop/<name>.json` or `<name>.diagram.json`
-5. User: StarUML → Tools → Import External Diagram → select file
+5. User: StarUML → File → Import → External Diagram (JSON)... → select file
 
 ## Verified Diagram Types
 
